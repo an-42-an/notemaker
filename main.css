@@ -126,6 +126,16 @@ li.selected > .note {
     border-radius: 4px;
     transition: background-color 0.2s, border 0.2s;
 }
+li.link-source > .note {
+    outline: 0.5px solid #b388ff;
+    background-color: #f3e8ff;
+    border-radius: 4px;
+    transition: background-color 0.2s, border 0.2s;
+}
+li.remove-link-source > .note {
+    background:#ffe5e5;
+    outline:0.5px solid red;
+}
 
 p{
     padding: 0;
@@ -161,4 +171,8 @@ h1, h2, h3, h4, h5, h6 {
 
 .help-btn:hover{
     background:#e0e0e0;
+}
+
+.links-bar a{
+    margin-right:8px;
 }
